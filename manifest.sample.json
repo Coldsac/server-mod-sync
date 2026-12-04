@@ -1,0 +1,6 @@
+{
+  "mods": [
+    {"mod_reference": "SML", "version": "3.12.1"},
+    {"mod_reference": "ContentLib", "version": "1.10.0"}
+  ]
+}
